@@ -1,3 +1,2 @@
-git add requirements.txt
-git commit -m "Fix: enable webhooks for PTB"
-git push origin main
+python-telegram-bot[webhooks]==20.3
+flask==3.0.0
